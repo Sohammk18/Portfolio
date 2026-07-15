@@ -1090,3 +1090,25 @@ section{
     background:#00d9ff;
     color:#08111f;
 }
+#certifications .counter-box{
+    padding:30px;
+}
+
+#certifications h3{
+    font-size:1.2rem;
+    margin-bottom:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 20px;
+    background:#00bcd4;
+    color:#fff;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.btn:hover{
+    background:#0097a7;
+}
